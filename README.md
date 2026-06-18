@@ -24,18 +24,9 @@ An LLM Wiki flips that. Instead of retrieving from raw documents at query time, 
 
 ## Mental model
 
-```
-   raw sources            the wiki                  you
-  (immutable)         (LLM-maintained)          (curator)
- ┌────────────┐  ingest  ┌──────────────┐  query  ┌──────────┐
- │ transcripts│ ───────► │  concepts/   │ ──────► │  ask     │
- │ articles   │          │  sources/    │         │  browse  │
- │ PDFs       │ ◄─────── │  synthesis/  │ ◄────── │  in      │
- │ posts      │   cite   └──────────────┘  file   │  Obsidian│
- └────────────┘                 ▲      back        └──────────┘
-                                 │  lint
-                                 └──────── health-check the graph
-```
+<p align="center">
+  <img alt="LLM Wiki mental model — raw sources (immutable) are ingested into an LLM-maintained wiki of concepts/sources/synthesis, which you query and curate in Obsidian; pages cite raw, answers file back, and lint health-checks the graph" src="./docs/assets/architecture.png" width="900">
+</p>
 
 Three layers: **raw sources** (your source of truth, never edited) → **the wiki** (the LLM owns it entirely) → **the schema** (`CLAUDE.md` / `SCHEMA.md`, the config that makes the LLM a disciplined maintainer instead of a generic chatbot). The full rationale is in **[WHITEPAPER.md](WHITEPAPER.md)**.
 
