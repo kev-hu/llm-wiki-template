@@ -1,0 +1,11 @@
+# Smart Connections / embeddings cache (regenerated locally)
+.smart-env/
+
+# Obsidian per-machine UI state (keep the rest of .obsidian if you commit it)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.trash/
+
+# OS / tooling
+.DS_Store
+node_modules/
